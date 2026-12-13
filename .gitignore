@@ -1,0 +1,37 @@
+.env
+.env.*
+*.env
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+*.wav
+*.lnk
+.deps/
+.run/
+.libs/
+
+# --- Added: keep secrets, local state and media out of git ---
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+.npmrc
+.pypirc
+# Local recordings and demo media
+*.webm
+*.mp4
+*.mov
+# Local environments and caches
+.venv/
+venv/
+.npm-cache/
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
